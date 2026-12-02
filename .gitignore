@@ -1,0 +1,48 @@
+# ================== Maven 构建产物 ==================
+target/
+pom.xml.releaseBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ================== IDE（IntelliJ / Eclipse / VS Code） ==================
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+
+# ================== 日志文件 ==================
+logs/
+*.log
+*.log.gz
+
+# ================== 临时文件 ==================
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+
+# ================== Vue 前端（如果前端在仓库内） ==================
+node_modules/
+dist/
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# ================== 本地配置（敏感信息，不要提交） ==================
+application-local.yml
+application-druid.yml
+application.yml
+application-local.properties
+.env.local
+
+# ================== 其他 ==================
+bin/
