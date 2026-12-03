@@ -59,6 +59,11 @@
             <groupId>com.hirofan</groupId>
             <artifactId>hirofan-piano</artifactId>
         </dependency>
+        <!-- 管理模块-->
+        <dependency>
+            <groupId>com.hirofan</groupId>
+            <artifactId>hirofan-manage</artifactId>
+        </dependency>
     </dependencies>
 
     <build>

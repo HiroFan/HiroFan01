@@ -182,6 +182,12 @@
                 <artifactId>hirofan-piano</artifactId>
                 <version>${hirofan.version}</version>
             </dependency>
+            <!-- 管理模块-->
+            <dependency>
+                <groupId>com.hirofan</groupId>
+                <artifactId>hirofan-manage</artifactId>
+                <version>${hirofan.version}</version>
+            </dependency>
         </dependencies>
     </dependencyManagement>
 
@@ -193,6 +199,7 @@
         <module>hirofan-generator</module>
         <module>hirofan-common</module>
         <module>hirofan-piano</module>
+        <module>hirofan-manage</module>
     </modules>
     <packaging>pom</packaging>
 
